@@ -8,13 +8,14 @@ import subprocess
 import sys
 import unittest
 from pathlib import Path
+from tempfile import TemporaryDirectory
 from unittest.mock import patch
 
 from gscc_entry_router import route as gscc_route
-from repository_entry_router import select_entry, DIRECT, GOVERNED
+from repository_entry_router import select_entry, DIRECT, GOVERNED, verify_local_entry_binding, AuthFailed
 
 ROOT=Path(__file__).resolve().parents[1]
-REPO="chainsolutions-wealthtech/Governed-Repository-Template"
+REPO="chainsolutions-wealthtech/Looping-"
 HEAD="b"*40
 MISSION=[
  ("JE VIENS CODER","CODE_AGENT","CODE_CHANGE"),
@@ -93,6 +94,31 @@ class DirectOwnerEntry(unittest.TestCase):
         d=select_entry(DIRECT,"JE VIENS CODER",read_github=adapter())
         for field in ("requires_gscc","requires_gse","requires_gacr","requires_f1","requires_preassigned_work_item","grants_gacr_claim","creates_gscc_receipt"):
             self.assertFalse(d[field],field)
+
+    def test_local_policy_matches_initialized_profile(self):
+        config=json.loads((ROOT/".governance/repository-entry-gates.json").read_text())
+        profile=json.loads((ROOT/".governance/profile.json").read_text())
+        self.assertEqual(config["repository"],REPO)
+        self.assertEqual(profile["repository"],REPO)
+        self.assertFalse(profile["template_source"])
+        self.assertEqual(set(config["authenticated_owner_logins"]),{"Wealthtechinnovations","Patricked-code"})
+        verify_local_entry_binding(config)
+        for login in config["authenticated_owner_logins"]:
+            d=select_entry(DIRECT,"JE VIENS CODER",read_github=adapter(login=login),expected_head=HEAD)
+            self.assertEqual(d["repository"],REPO)
+            self.assertTrue(d["may_write"])
+
+    def test_inherited_source_policy_rejected_before_github_calls(self):
+        import repository_entry_router as router
+        config=json.loads((ROOT/".governance/repository-entry-gates.json").read_text())
+        config["repository"]="chainsolutions-wealthtech/Governed-Repository-Template"
+        def forbidden(path):
+            raise AssertionError("unexpected GitHub call: "+path)
+        with patch.object(router,"policy",return_value=config):
+            d=select_entry(DIRECT,"JE VIENS CODER",read_github=forbidden)
+        self.assertEqual(d["status"],"LOCAL_REPOSITORY_BINDING_MISMATCH")
+        self.assertFalse(d["may_write"])
+        self.assertFalse(d["grants_gacr_claim"])
 
     def test_F_untrusted_nonowner_refused_even_with_push(self):
         for actor in ["user-claims-owner","attacker","github-actions[bot]","wealThtechinnovations"]:

@@ -1,6 +1,6 @@
 # STATUS — État courant
 
-> State: `BASELINE_QUALIFIED_CI_BLOCKED`
+> State: `BASELINE_QUALIFIED_CI_RECOVERED`
 
 - Repository: `chainsolutions-wealthtech/Looping-`
 - Branch: `main`
@@ -16,10 +16,10 @@
 Les sources, l’inventaire au SHA d’audit, le contexte, l’architecture initiale, les risques, dépendances et critères de projet sont documentés. Le profil applicatif et l’infrastructure sont explicitement différés. Le détail est possédé par docs/baseline/BASELINE.json et ses sous-documents ; le checkpoint porte la preuve de publication.
 
 ## Gates ouverts
-La CI complète reste en échec sur les défauts de portabilité client CI-B01/CI-B02. Les étapes SKIPPED ne sont pas validées. LOOP-INIT-001 reste IN_PROGRESS et son critère GREEN n’est pas clôturé. La définition documentaire W1 peut progresser sous ses propres contrôles ; ni le moteur, ni les parcours automatisés, ni une infrastructure ne sont déclarés actifs.
+Les défauts historiques de portabilité client CI-B01/CI-B02 ont été corrigés par la PR #3. Sur main au commit `7217565312c72a1cfb9d9003f213c48eaf92c3d7`, Governance CI [49876955433](https://github.com/chainsolutions-wealthtech/Looping-/actions/runs/49876955433), GACR [49876955637](https://github.com/chainsolutions-wealthtech/Looping-/actions/runs/49876955637) et First Touch [49876955522](https://github.com/chainsolutions-wealthtech/Looping-/actions/runs/49876955522) ont réussi le 16 décembre 2026. Les étapes SKIPPED ne sont pas validées. LOOP-INIT-001 reste IN_PROGRESS et son critère GREEN n’est pas clôturé. La définition documentaire W1 peut progresser sous ses propres contrôles ; ni le moteur, ni les parcours automatisés, ni une infrastructure ne sont déclarés actifs.
 
 ## Mémoire et historique
 U11 poursuit l’action globale depuis la mémoire canonique. Les textes et les actions disponibles restent enregistrés ; les lacunes historiques restent visibles. L’attestation bootstrap concerne son commit d’initialisation historique, pas la readiness actuelle. Reprise : docs/memory/CHECKPOINT.json, puis NEXT_ACTION.
 
 ## Vérification de publication
-Le lot de baseline `3ef82febc03d3452a6c740eb7f04b15e012ff103` a été relu sur GitHub : 34 blobs et 13 contenus principaux conformes. La structure passe en CI ; les défauts de portabilité restent ouverts. Le checkpoint et BASELINE possèdent les preuves détaillées.
+Le lot de baseline `3ef82febc03d3452a6c740eb7f04b15e012ff103` a été relu sur GitHub : 34 blobs et 13 contenus principaux conformes. La structure passait en CI ; les défauts de portabilité étaient alors ouverts. Cette observation historique est conservée ; voir les preuves de correction ci-dessus. Le checkpoint et BASELINE possèdent les preuves détaillées.
