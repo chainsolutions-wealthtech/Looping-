@@ -25,3 +25,6 @@ Définir le contrat W1 de constitution et coordination documentaire à partir de
 
 ## Limites
 Cette action ne répare pas les workflows GSCC/GACR, n’active pas le moteur et ne déploie rien. Les défauts de portabilité CI historiques ont été corrigés par la PR #3, avec preuve sur main `7217565312c72a1cfb9d9003f213c48eaf92c3d7`. La clôture formelle de LOOP-INIT-001 et les autres gates opérationnels ne sont pas déclarés satisfaits par cette seule preuve.
+
+## Reprise du candidat W1
+Lire [W1_CONTRACT.md](docs/intake/W1_CONTRACT.md) puis les sous-étapes de ROADMAP. Vérifier le HEAD et la PR propriétaire du candidat, ses critères et CI ; après validation et autorisation, effectuer la transition native de WORK-SPEC-W1-001, puis choisir le prochain travail admissible. Tant que la transition n'est pas prouvée, conserver SPECIFY_DOCUMENT_CONSTITUTION_WORKFLOW / READY. Ne jamais créer une seconde tâche W1.

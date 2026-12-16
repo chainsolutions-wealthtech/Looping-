@@ -110,3 +110,6 @@ Les entrées suivantes doivent documenter les changements durables, décisions, 
 - Projection de continuités GACR relue vide ; aucun continuity_id, session ou claim créé.
 - WORK-SPEC-W1-001 et la prochaine action SPECIFY_DOCUMENT_CONSTITUTION_WORKFLOW sont inchangés.
 - Les dates natives indisponibles restent null ; les textes sont conservés en JSON lorsque nécessaire pour préserver leurs espaces Markdown.
+
+## 16 décembre 2026 — Portabilité et continuité du chantier
+PR #3 et #4 fusionnées, preuves exact SHA dans docs/baseline/CI_COMPATIBILITY.md et STATUS. Le propriétaire demande une feuille de route détaillée versionnée, mémoire permanente et progression automatique hors connexion ; plan consolidé dans ROADMAP, contrat W1 proposé dans docs/intake/W1_CONTRACT.md. Automatisation ChatGPT horaire créée et active ; premier passage non attesté. Aucun claim, session, second dispatcher, ni transition W1 inventés. Le candidat doit être validé avant publication ; la reprise reste WORK-SPEC-W1-001.

@@ -91,5 +91,25 @@
     "task_changed": false,
     "work_revision": 2,
     "intake": "INTAKE-0004"
+  },
+  "current_continuation": {
+    "observed_input_head_sha": "ab13be4a5691428a654633fc33f5f9c52cf16a8c",
+    "observed_date": "2026-12-16",
+    "verified_ci_run": 49881459601,
+    "verified_relay_run": 49881459165,
+    "work_item": "WORK-SPEC-W1-001",
+    "work_status": "READY",
+    "contract": "docs/intake/W1_CONTRACT.md",
+    "roadmap": "ROADMAP.md",
+    "candidate_status": "SPECIFIED_NOT_IMPLEMENTED_REVIEW_PENDING",
+    "automation": "Continuité gouvernée Looping",
+    "automation_status": "CREATED_ACTIVE_FIRST_RUN_NOT_ATTESTED",
+    "next_action": "SPECIFY_DOCUMENT_CONSTITUTION_WORKFLOW",
+    "limits": [
+      "NO_COMPATIBLE_AVAILABLE_AGENT",
+      "No live F1 or claim attested",
+      "GRT #347 publication pending",
+      "No native W1 transition"
+    ]
   }
 }

@@ -38,3 +38,6 @@ Les lecteurs des migrations, catalogues, projections source-only, tests de fixtu
 
 ## Disposition de découverte
 La capture de baseline est qualifiée avec ces défauts ouverts. La rédaction du contrat W1 peut avancer sur des documents versionnés avec la porte B vérifiée. L’activation du parcours A, du relais automatisé, du moteur et la clôture GREEN de LOOP-INIT-001 restent non acquises. Aucun reçu de release ou état live n’est fabriqué.
+
+## Qualification post-correctif — 16 décembre 2026
+CI-B01/B02 corrigés sur Looping- par [PR #3](https://github.com/chainsolutions-wealthtech/Looping-/pull/3), commit 7217565312c72a1cfb9d9003f213c48eaf92c3d7, GACR 49876955637 et CI 49876955433 SUCCESS. Autorité locale corrigée par [PR #4](https://github.com/chainsolutions-wealthtech/Looping-/pull/4), main ab13be4a5691428a654633fc33f5f9c52cf16a8c, CI 49881459601 et GACR 49881459165 SUCCESS. GRT #347 candidat testé, publication externe non attestée. Ces preuves postérieures complètent le diagnostic historique sans le réécrire.
