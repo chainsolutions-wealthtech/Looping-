@@ -4,15 +4,17 @@
   "canonical_branch": "main",
   "canonical_revision": 5,
   "work_revision": 2,
-  "observed_head_sha": "d901df90cac6a52e0264c4a0369b86a07c6f300b",
+  "observed_head_sha": "ab13be4a5691428a654633fc33f5f9c52cf16a8c",
   "current_checkpoint": "docs/memory/CHECKPOINT.json",
   "current_handoff": null,
   "next_action": "SPECIFY_DOCUMENT_CONSTITUTION_WORKFLOW",
   "blockers": [
-    "Full CI/release: CI-B01 and CI-B02 remain open",
-    "Historical coverage incomplete; runtime deferred"
+    "Historical CI-B01/CI-B02 repaired: PR #3/#4; see STATUS and checkpoint current_continuation",
+    "W1 native work remains READY; no compatible agent observed",
+    "Historical coverage incomplete; runtime deferred",
+    "GRT #347 publication pending"
   ],
-  "freshness": "CONVERSATION_CAPTURE_RECONCILED",
+  "freshness": "CONTINUATION_EVIDENCE_UPDATED_NO_NATIVE_REVISION_TRANSITION",
   "bootstrap_attestation_subject_sha": "4900f36b8aecc6cea8d7f77179f079d635c0a924",
   "attestation_model": "CHILD_COMMIT_ATTESTS_INITIALIZATION_COMMIT",
   "memory_index": "docs/memory/README.md",

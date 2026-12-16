@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "repository": "chainsolutions-wealthtech/Looping-",
-  "updated_at": "2026-11-13T22:58:28+00:00",
+  "updated_at": "2026-12-16",
   "role": "MATERIAL_ACTION_EVIDENCE_LEDGER",
   "event_timestamp_rule": "null quand la date originale n’est pas exposée ; recorded_at date uniquement l’enregistrement.",
   "actions": [
@@ -230,6 +230,48 @@
       ],
       "event_timestamp": null,
       "recorded_at": "2026-11-13T22:58:28+00:00",
+      "provider_session_ref": null
+    },
+    {
+      "action_id": "LOOP-ACT-018",
+      "kind": "PORTABILITY_AND_LOCAL_OWNER_RECOVERY",
+      "result": "VERIFIED",
+      "description": "PR #3 et #4 fusionnées ; CI et GACR post-fusion réussis sur main, états protégés préservés.",
+      "evidence_refs": [
+        "https://github.com/chainsolutions-wealthtech/Looping-/pull/3",
+        "https://github.com/chainsolutions-wealthtech/Looping-/pull/4",
+        "https://github.com/chainsolutions-wealthtech/Looping-/actions/runs/49881459601",
+        "https://github.com/chainsolutions-wealthtech/Looping-/actions/runs/49881459165"
+      ],
+      "event_timestamp": null,
+      "recorded_at": "2026-12-16",
+      "provider_session_ref": null
+    },
+    {
+      "action_id": "LOOP-ACT-019",
+      "kind": "SCHEDULED_CONTINUITY_CONFIGURATION",
+      "result": "VERIFIED",
+      "description": "Création confirmée de l'automatisation ChatGPT horaire Continuité gouvernée Looping ; premier passage non attesté. GACR reste seul dispatcher.",
+      "evidence_refs": [
+        "ROADMAP.md",
+        "docs/memory/README.md"
+      ],
+      "event_timestamp": "2026-12-16T19:19:07.743719Z",
+      "recorded_at": "2026-12-16",
+      "provider_session_ref": null
+    },
+    {
+      "action_id": "LOOP-ACT-020",
+      "kind": "W1_CONTRACT_AND_ROADMAP_CANDIDATE",
+      "result": "DOCUMENTED",
+      "description": "Contrat W1, matrice, parcours et recette préparés ; feuille de route détaillée consolidée, sans mutation de queue. Candidat à valider.",
+      "evidence_refs": [
+        "docs/intake/W1_CONTRACT.md",
+        "ROADMAP.md",
+        "NEXT_ACTION.md"
+      ],
+      "event_timestamp": null,
+      "recorded_at": "2026-12-16",
       "provider_session_ref": null
     }
   ]

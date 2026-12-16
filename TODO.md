@@ -65,4 +65,10 @@ Le propriétaire détaillé est [docs/memory/REQUESTS.json](docs/memory/REQUESTS
 - Détailler les contrats de workflows puis le raccordement moteur : LOOP-REQ-003/004/007/008.
 
 ## Découverte qualifiée et restant
-La baseline est possédée par docs/baseline/BASELINE.json. Le travail suivant est la spécification W1 ; les correctifs CI-B01/CI-B02 restent ouverts dans leur propriétaire, ainsi que les lacunes historiques. Les cases de découverte cochées ne signifient ni infrastructure observée ni CI complète réussie.
+La baseline est possédée par docs/baseline/BASELINE.json. Le travail suivant est la spécification W1 ; les correctifs CI-B01/CI-B02 ont été livrés par PR #3 et leurs preuves actualisées dans leur propriétaire, ainsi que les lacunes historiques. Les cases de découverte cochées ne signifient ni infrastructure observée ni CI complète réussie.
+
+## Reprise permanente
+- [ ] Valider le candidat [W1](docs/intake/W1_CONTRACT.md) et effectuer la transition native WORK-SPEC-W1-001 seulement après ses critères.
+- [ ] Suivre les sous-étapes détaillées de [ROADMAP.md](ROADMAP.md), sans seconde queue.
+- [ ] Observer le premier passage planifié ChatGPT et les runs schedule GACR ; traiter les limites d'accès et d'autorité sans faux claim.
+- [ ] Réconcilier les dépendances GRT #347 et Looping #2 à leurs propriétaires.
