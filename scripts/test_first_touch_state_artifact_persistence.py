@@ -9,7 +9,7 @@ import zipfile
 from pathlib import Path
 
 import first_touch_state_artifact as artifact_state
-from first_touch_field_block_gate import install_schema
+from first_touch_field_block_gate import install_schema, DB_ROOT
 from first_touch_state_artifact import merge_previous
 
 ROOT=Path(__file__).resolve().parents[1]
@@ -20,7 +20,7 @@ def install_all(path:Path):
     try:
         install_schema(conn)
         for name in ("008_gscc_observable_entry_pipeline.sql","009_gscc_post_q1_gate_route.sql"):
-            conn.executescript((ROOT/".governance"/"control-plane-db"/name).read_text(encoding="utf-8"))
+            conn.executescript((DB_ROOT/name).read_text(encoding="utf-8"))
         conn.commit()
     finally:
         conn.close()

@@ -15,7 +15,7 @@ from gscc_gacr.admission_gse_projection import project_pre_gacr_admission_gse_st
 from gacr_continuity_coordination import default_state as default_continuity_state, resolve_logical_agent_alias_docs
 
 ROOT=Path(__file__).resolve().parents[1]
-MIGRATION=ROOT/".governance"/"control-plane-db"/"011_gscc_session_runtime.sql"
+MIGRATION=(ROOT/".governance"/"control-plane-db" if (ROOT/".template-source").is_file() else ROOT/"schemas"/"gscc-runtime")/"011_gscc_session_runtime.sql"
 CONTINUITY_STATE=ROOT/".governance"/"control-plane-state"/"gacr-continuities.json"
 SESSIONS_STATE=ROOT/".governance"/"control-plane-state"/"gacr-sessions.json"
 FORENSICS_STATE=ROOT/".governance"/"control-plane-state"/"gacr-forensics.json"

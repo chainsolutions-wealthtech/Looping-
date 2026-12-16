@@ -21,7 +21,7 @@ DISPATCHES = ROOT / ".governance/control-plane-state/gacr-dispatches.json"
 CLAIMS = ROOT / ".governance/control-plane-state/gacr-claims.json"
 TASKS = ROOT / ".governance/control-plane-state/tasks.json"
 POLICY = ROOT / ".governance/agent-relay/gscc-admission-access-policy.json"
-MIGRATION = ROOT / ".governance/control-plane-db/012_gscc_q12_renewal.sql"
+MIGRATION = (ROOT / ".governance/control-plane-db" if (ROOT / ".template-source").is_file() else ROOT / "schemas/gscc-runtime") / "012_gscc_q12_renewal.sql"
 DOCUMENTS = (
     "00_START_HERE.md", "GOVERNANCE.md",
     "docs/control-plane/GSCC_ADMISSION_ACCESS_GATE.md",
