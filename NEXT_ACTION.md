@@ -24,4 +24,4 @@ Définir le contrat W1 de constitution et coordination documentaire à partir de
 - mémoire, preuves et prochaine action mises à jour sans seconde queue.
 
 ## Limites
-Cette action ne répare pas les workflows GSCC/GACR, n’active pas le moteur et ne déploie rien. Les défauts CI restent ouverts et le critère GREEN de LOOP-INIT-001 reste insatisfait.
+Cette action ne répare pas les workflows GSCC/GACR, n’active pas le moteur et ne déploie rien. Les défauts de portabilité CI historiques ont été corrigés par la PR #3, avec preuve sur main `7217565312c72a1cfb9d9003f213c48eaf92c3d7`. La clôture formelle de LOOP-INIT-001 et les autres gates opérationnels ne sont pas déclarés satisfaits par cette seule preuve.
