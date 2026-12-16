@@ -7,7 +7,7 @@ Cette roadmap ordonne les demandes de docs/memory/REQUESTS.json. Elle constitue 
 | RP-00 — Sources et chronologie | Corpus accessible enregistré ; lacunes ouvertes | Aucune | U01..U10, sources historiques, ledger et preuves d’import ; REQ-005/009/011 | Sources accessibles vérifiées ; couverture et lacunes explicites ; reconstitution exhaustive non prétendue |
 | RP-01 — Mémoire et registre | DOCUMENTED et relu sur GitHub ; preuves dans le checkpoint | RP-00 | Mémoire canonique, 20 demandes, méthode, contexte, architecture initiale, roadmap ; REQ-001/002/006/010/012..020 | Propriétaires uniques, sources exactes, références cohérentes, intake revu et relecture GitHub |
 | RP-02 — Baseline et qualification | QUALIFIED_WITH_KNOWN_DEFECTS historique ; CI-B01/B02 corrigés par PR #3 et autorité locale PR #4 | RP-01 | BASELINE, inventaire, qualification, risques/dépendances/critères et reports explicites | Capture/qualification achevée ; CI et gates opérationnels ne sont pas clôturés |
-| RP-03 — Constitution documentaire et workflows | READY_DOCUMENTARY_SPEC | RP-02 qualifiée | WORK-SPEC-W1-001 : contrat W1 en premier, squelette, propriétaires, entrées/sorties, cas nouveau/existant | Contrat complet et traçable ; aucune capacité déclarée implémentée |
+| RP-03 — Constitution documentaire et workflows | W1_DOCUMENTED_W2_READY | RP-02 qualifiée | WORK-SPEC-W1-001 : contrat W1 en premier, squelette, propriétaires, entrées/sorties, cas nouveau/existant | Contrat complet et traçable ; aucune capacité déclarée implémentée |
 | RP-04 — Cahier des charges et architecture cible | Initialisation documentaire faite ; détail PLANNED | RP-03 | Besoins, règles métier, données, qualité, profils d’application de BASE, contrats d’intégration ; REQ-008/019 | Informations manquantes et décisions ouvertes visibles ; conception suffisante pour le lot concerné |
 | RP-05 — Contrat moteur et premier raccordement | SPECIFIED_NOT_IMPLEMENTED | RP-04 | Schéma/version BASE, chargeur, rattachements, compatibilité du prototype et ports existants ; REQ-007/008 | Scénarios de validation définis, lot borné admis, raccordement démontré avec ses limites |
 | RP-06 — Boucle complète démontrée | PLANNED | RP-05 | Une instruction accessible → source → demande → document → plan → travail autorisé → preuve → reprise | Traçabilité bout en bout, ambiguïté/contradiction et interruption traitées ; non-régression démontrée |
@@ -34,9 +34,9 @@ Ce tableau complète les phases existantes. Les repères ci-dessous sont des sou
 | RP-02.B | Observer déclenchements planifiés GACR | RP-02.A | runs schedule réussis et absence de régression observée | à observer |
 | RP-02.C | Réconcilier GRT #347 avec main, revue, CI, publication et pilote | chantier externe GR-000346 | livraison GRT attestée ; pas d'écrasement des états | externe, candidat CI vert |
 | RP-02.D | Qualifier adoption/mise à niveau Looping et PR #2 de liaison MCP/S1/S2 | RP-02.C pour distribution ; mandat distinct #2 | diff préservant bindings, revue, preuve réelle | à qualifier |
-| RP-03.A | W1 contrat, matrice, squelette et deux parcours | WORK-SPEC-W1-001 READY | contrat complet | candidat spécifié |
-| RP-03.B | W1 revue, CI, preuve et transition native | RP-03.A | critères W1 et autorité de transition | restant |
-| RP-03.C | W2 arrivée, audit, réconciliation | W1 validé | contrat/fixtures, séparation des portes | à spécifier |
+| RP-03.A | W1 contrat, matrice, squelette et deux parcours | WORK-SPEC-W1-001 DONE documentaire | contrat complet | spécification publiée |
+| RP-03.B | W1 revue technique, CI, preuve et transition native | RP-03.A | critères W1 et autorité de transition | documentaire terminé ; revue humaine indépendante non attestée |
+| RP-03.C | W2 arrivée, audit, réconciliation | W1 validé | contrat/fixtures, séparation des portes | READY |
 | RP-03.D | W3 collecte, qualification et intake | W1/W2 | provenance, dédup, contradiction, rattachements | à spécifier |
 | RP-03.E | T1 mémoire/continuité et T2 intégrité/traçabilité | W1–W3 | tests de reprise, exact HEAD, absence de doublons | à spécifier |
 | RP-04.A | W4 cahier des charges évolutif | RP-03 | besoins, règles métier, profils, inconnues, critères | à détailler |
@@ -53,3 +53,6 @@ Ce tableau complète les phases existantes. Les repères ci-dessous sont des sou
 | RP-07.C | Livraison et exploitation | RP-07.A/B | CI/revue/déploiement et observation attestés | restant |
 
 Les lacunes historiques LOOP-REQ-005/015 restent ouvertes en transversal. Ne pas reporter un blocage externe sur un lot indépendant admissible. Aucun déploiement, nouveau droit, ni fusion externe n'est autorisé par le tableau.
+
+## Liaison à la file native
+W1 documentaire est DONE au titre des preuves PR #5 ; W2 est READY. Les 18 autres successeurs sont PENDING (pas dispatchables). La file unique .governance/work/work-items.json contient les identifiants, priorités, dépendances, sorties et critères détaillés. Les étapes externes GRT #347 et Looping #2 restent suivies à leurs autorités respectives ; aucune nouvelle queue. Les transitions READY/DONE exigent preuve, autorité, dépendances, exact HEAD et contrôle des collisions. Les statuts d'exécution ne doivent pas être déduits d'un texte de roadmap.

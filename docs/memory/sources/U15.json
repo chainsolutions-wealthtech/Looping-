@@ -1,0 +1,12 @@
+{
+  "schema_version": "1.0.0",
+  "source_id": "U15",
+  "kind": "USER_REQUEST",
+  "repository": "chainsolutions-wealthtech/Looping-",
+  "source_text": "Ok, donc là maintenant tout va continuer en automatique, il n'y aura plus ces erreurs-là. Bon, ces travaux restants là, est-ce que tu les as mis quelque part sur Git dans une certaine mémoire, dans une feuille de route, dans un cahier des charges ? Ne pas qu'on se perde. Et voilà, pour qu'on puisse retrouver toujours, toujours ça à chaque fois qu'on se connecte ou qu'on fait le projet. Et aussi que tout ça puisse continuer automatiquement. Pour ne plus qu'on se perde et ne plus qu'on ait à reprendre ça. Donc ça c'est le premier point. Le second point, liste toutes les prochaines actions détaillées, chantier, travaux. Tu les listes, tu les organises, tu les mets quelque part pour ne plus qu'on les oublie. Et fais que tout ça puisse se faire, ce travail puisse se faire automatiquement. Et ensuite, si tu peux là maintenant, passe à la prochaine chose à faire, à la prochaine étape. Donc voilà. Il faut que toutes les prochaines étapes soient cohérentes et qu'elles puissent s'exécuter automatiquement, même quand on n'est pas connecté",
+  "interpretation": "Mandat de conservation, planification native et continuité automatique du chantier. Pas d'autorisation de modification de droits, de déploiement externe ni de contournement des gates.",
+  "observed_at": "2026-12-16T19:23:28+00:00",
+  "message_timestamp": null,
+  "provider_conversation_ref": null,
+  "capture_method": "Visible conversation context; local sequence, not a provider-native export or exhaustive intervening history."
+}

@@ -113,3 +113,6 @@ Les entrées suivantes doivent documenter les changements durables, décisions, 
 
 ## 16 décembre 2026 — Portabilité et continuité du chantier
 PR #3 et #4 fusionnées, preuves exact SHA dans docs/baseline/CI_COMPATIBILITY.md et STATUS. Le propriétaire demande une feuille de route détaillée versionnée, mémoire permanente et progression automatique hors connexion ; plan consolidé dans ROADMAP, contrat W1 proposé dans docs/intake/W1_CONTRACT.md. Automatisation ChatGPT horaire créée et active ; premier passage non attesté. Aucun claim, session, second dispatcher, ni transition W1 inventés. Le candidat doit être validé avant publication ; la reprise reste WORK-SPEC-W1-001.
+
+## 2026-12-16T19:23:28+00:00 — W1 documentaire et plan natif
+PR #5 publiée sur main 6ad4108a2d14c5fba36d61ad644af4899b50073e, CI 49883491259 et GACR 49883491296 réussis. W1 documentaire qualifié, W2 READY, 18 successeurs PENDING. Mandat U15/INTAKE-0005 réconcilié par projection directe suivant ADR-0003 ; aucun helper natif non exécuté revendiqué, aucun claim/session créé. Prochaine action SPECIFY_ARRIVAL_AUDIT_RECONCILIATION_WORKFLOW. Révisions mémoire 6/3, work registry 4. La preuve de fusion du lot de transition sera portée par Git et son commentaire de livraison.

@@ -1,0 +1,38 @@
+{
+  "schema_version": "1.0.0",
+  "intake_id": "INTAKE-0005",
+  "sequence": 5,
+  "status": "RECONCILED",
+  "source_type": "chatgpt",
+  "source_id": "docs/memory/sources/U15.json",
+  "source_message_ids": [
+    "U15"
+  ],
+  "source_digest": "0591b5dec4ff321d98c903de05ccce8072c4049b903aca20c7fed24517ca6f99",
+  "observed_at": "2026-12-16T19:23:28+00:00",
+  "summary": "Conserver le plan détaillé dans Git, organiser les travaux futurs dans le registre natif et poursuivre automatiquement les étapes admissibles, sans perdre le point de reprise.",
+  "disposition": "TASK",
+  "reviewed_at": "2026-12-16T19:23:28+00:00",
+  "canonical_effect": true,
+  "work_effect": true,
+  "review": {
+    "method": "DIRECT_OWNER_DOCUMENTARY_RECONCILIATION",
+    "authority_source": "U15; historical explicit Door B U09",
+    "scope": "W1 documentary completion and planned native work items; no runtime claim or external mutation",
+    "entry_route": "00_DIRECT_OWNER_ENTRY.md",
+    "selection_source": "U09",
+    "actor": "Patricked-code",
+    "observed_permissions": {
+      "admin": true,
+      "maintain": true,
+      "pull": true,
+      "push": true,
+      "triage": true
+    },
+    "observed_head": "6ad4108a2d14c5fba36d61ad644af4899b50073e",
+    "role": "PLANNER_AGENT",
+    "connection_intent": "CONTEXT_INTAKE",
+    "helper_command_executed": false,
+    "gacr_continuity_created": false
+  }
+}

@@ -3,10 +3,10 @@
   "ledger_id": "LOOP-CONVERSATION-001",
   "id_namespace": "REPOSITORY_LOCAL_NOT_PROVIDER_NATIVE",
   "repository": "chainsolutions-wealthtech/Looping-",
-  "updated_at": "2026-11-13T22:58:28+00:00",
+  "updated_at": "2026-12-16T19:23:28+00:00",
   "provider_conversation_ref": null,
   "coverage": {
-    "user_source_blocks": 14,
+    "user_source_blocks": 15,
     "prior_consolidated_source": "docs/intake/sources/conversation/methodologie-architecture-modulaire.source.json",
     "historical_sources": "docs/intake/SOURCE_REGISTER.json",
     "assistant_records": 17,
@@ -14,10 +14,11 @@
     "known_gaps": [
       "Les anciens messages assistant antérieurs à la fenêtre disponible ne sont pas tous accessibles comme messages bruts.",
       "Les dates originales des messages et identifiants privés fournisseur ne sont pas exposés.",
-      "Les actions non attestées par les sources ou GitHub ne sont pas reconstituées comme des faits."
+      "Les actions non attestées par les sources ou GitHub ne sont pas reconstituées comme des faits.",
+      "Des échanges intervenus entre U14 et le mandat U15 ne sont pas reproduits comme verbatim exhaustif ; les preuves PR #3/#4/#5 et ACTIONS portent les actes observés."
     ],
-    "future_capture": "Écriture par les agents pendant leur travail ; aucun collecteur permanent de conversations n’est installé.",
-    "captured_through_user_message": "U14"
+    "future_capture": "Capture des sources accessibles lors des interventions, complétée par continuité ChatGPT programmée ; couverture exhaustive fournisseur non attestée.",
+    "captured_through_user_message": "U15"
   },
   "user_messages": [
     {
@@ -192,6 +193,16 @@
       "sequence": 14,
       "source_ref": "docs/memory/sources/U14.json",
       "source_text_sha256": "b32d2aaf70a5af1f10bf560ac7a0dbbef631c5e27dd33dce5a374970c20b1de7",
+      "message_timestamp": null,
+      "timestamp_status": "UNAVAILABLE",
+      "capture": "VISIBLE_TEXT_JSON_SOURCE_BLOCK"
+    },
+    {
+      "message_id": "U15",
+      "speaker": "user",
+      "sequence": 15,
+      "source_ref": "docs/memory/sources/U15.json",
+      "source_text_sha256": "347d59964c84ee60537bb49adf5c10b57346201803d1fa2eb919e9926d8720e0",
       "message_timestamp": null,
       "timestamp_status": "UNAVAILABLE",
       "capture": "VISIBLE_TEXT_JSON_SOURCE_BLOCK"

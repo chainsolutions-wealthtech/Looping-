@@ -1,9 +1,9 @@
 {
   "schema_version": "1.0.0",
-  "latest_sequence": 4,
-  "reconciled_through_sequence": 4,
-  "canonical_revision": 5,
-  "work_revision": 2,
+  "latest_sequence": 5,
+  "reconciled_through_sequence": 5,
+  "canonical_revision": 6,
+  "work_revision": 3,
   "pending_intake_ids": [],
-  "last_reconciliation_digest": "acf75093adbfc0b397d6f50b4da0eba3a21e19e38319e03dd4cdad4f3c6c6fc2"
+  "last_reconciliation_digest": "1735b88d503bde0c174d3eb2247626036a293d269ceaa5f4962ab43614631751"
 }
