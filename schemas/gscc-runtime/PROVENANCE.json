@@ -1,0 +1,22 @@
+{
+  "source_repository": "chainsolutions-wealthtech/Governed-Repository-Template",
+  "source_commit": "78c03f29f79ccfb54157af0dfc990e2d4cd1fb5e",
+  "role": "STATIC_RUNTIME_CONTRACTS_ONLY",
+  "assets": [
+    {
+      "path": "schemas/gscc-runtime/007_first_touch_field_block_gate.sql",
+      "source_path": ".governance/control-plane-db/007_first_touch_field_block_gate.sql",
+      "source_blob": "82c1a939dcf3b398143a193aa557c5c0d1ec1c18"
+    },
+    {
+      "path": "schemas/gscc-runtime/first-touch-field-block-gate-catalog.json",
+      "source_path": ".governance/control-plane-state/first-touch-field-block-gate-catalog.json",
+      "source_blob": "25a817b0a9b94a049270b9af2bd6fef4733ffe4b"
+    },
+    {
+      "path": "schemas/gscc-runtime/first-touch-entry-contract.json",
+      "source_path": ".governance/control-plane-state/first-touch-entry-contract.json",
+      "source_blob": "5c36242da05b114ea35377ae5056330c11747724"
+    }
+  ]
+}

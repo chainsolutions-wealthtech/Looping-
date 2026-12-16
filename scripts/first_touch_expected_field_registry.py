@@ -7,7 +7,8 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 PROBE_ROOT = ROOT / "docs" / "control-plane" / "probes"
-OUT = ROOT / ".governance" / "control-plane-state" / "first-touch-expected-field-registry.json"
+TEMPLATE_SOURCE = (ROOT / ".template-source").is_file()
+OUT = (ROOT / ".governance" / "control-plane-state" if TEMPLATE_SOURCE else ROOT / ".governance" / "gscc") / "first-touch-expected-field-registry.json"
 TOOL_SCHEMA_SNAPSHOT = ROOT / ".governance" / "control-plane-state" / "chatgpt-github-tool-schema-snapshot.json"
 
 CANONICAL_CONNECTION_FIELDS = [
@@ -803,6 +804,7 @@ def main():
         "authority_granted":False,
     }
     out["expected_observation_count"] = len(out["expected_observations"])
+    OUT.parent.mkdir(parents=True, exist_ok=True)
     OUT.write_text(json.dumps(out,indent=2,ensure_ascii=False,sort_keys=True)+"\n",encoding="utf-8")
     print(json.dumps({"status":"EXPECTED_FIELD_REGISTRY_BUILT","field_count":len(fields),"expected_observation_count":out["expected_observation_count"],"output":str(OUT)},indent=2))
 

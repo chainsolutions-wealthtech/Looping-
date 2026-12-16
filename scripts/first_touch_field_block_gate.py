@@ -11,8 +11,10 @@ from pathlib import Path
 from typing import Any
 
 ROOT = Path(__file__).resolve().parents[1]
-DB_ROOT = ROOT / ".governance" / "control-plane-db"
-CATALOG_PATH = ROOT / ".governance" / "control-plane-state" / "first-touch-field-block-gate-catalog.json"
+TEMPLATE_SOURCE = (ROOT / ".template-source").is_file()
+RUNTIME_CONTRACTS = ROOT / "schemas" / "gscc-runtime"
+DB_ROOT = ROOT / ".governance" / "control-plane-db" if TEMPLATE_SOURCE else RUNTIME_CONTRACTS
+CATALOG_PATH = (ROOT / ".governance" / "control-plane-state" if TEMPLATE_SOURCE else RUNTIME_CONTRACTS) / "first-touch-field-block-gate-catalog.json"
 
 
 def jdump(value: Any) -> str:
