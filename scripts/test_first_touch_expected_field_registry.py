@@ -17,6 +17,13 @@ def main():
         # Clients do not receive historical probe evidence. Exercise the real
         # portable registry builder in a temporary output, with all canonical fields.
         import tempfile
+        import hashlib
+        provenance = mod.json.loads((ROOT/"schemas/gscc-runtime/PROVENANCE.json").read_text(encoding="utf-8"))
+        assert provenance["role"] == "STATIC_RUNTIME_CONTRACTS_ONLY"
+        for asset in provenance["assets"]:
+            data = (ROOT/asset["path"]).read_bytes()
+            digest = hashlib.sha1(f"blob {len(data)}\0".encode()+data).hexdigest()
+            assert digest == asset["source_blob"], asset
         with tempfile.TemporaryDirectory() as td:
             mod.OUT = Path(td) / "registry.json"
             mod.main()

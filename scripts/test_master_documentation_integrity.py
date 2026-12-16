@@ -30,6 +30,11 @@ def load(path:str)->dict:
     return json.loads(read(path))
 
 def main()->None:
+    if not (ROOT/".template-source").is_file():
+        assert not (ROOT/"docs/control-plane").exists()
+        assert not (ROOT/".governance/control-plane-state").exists()
+        print("MASTER_DOCUMENTATION_SOURCE_ONLY_SKIP: governed target client")
+        return
     master=read(MASTER)
     req=read(REQ)
 

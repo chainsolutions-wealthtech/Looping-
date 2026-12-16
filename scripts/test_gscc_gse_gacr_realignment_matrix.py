@@ -6,7 +6,8 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 TARGET = ROOT / ".governance/control-plane-state/gscc-gse-gacr-realignment.json"
-CURRENT = ROOT / ".governance/control-plane-state/first-touch-field-block-gate-catalog.json"
+from first_touch_field_block_gate import CATALOG_PATH
+CURRENT = CATALOG_PATH
 POST_Q1_ROUTER = ROOT / ".governance/gscc-post-q1-router.json"
 
 
@@ -17,6 +18,21 @@ def load(path: Path):
 
 
 def main():
+    if not (ROOT/".template-source").is_file():
+        # Validate deployed catalogue and actual client router, not source roadmap history.
+        current = load(CURRENT)
+        post_q1 = load(POST_Q1_ROUTER)
+        assert {item["block_id"] for item in current["blocks"]} == {f"B{i:02d}" for i in range(31)}
+        assert len({item["gate_id"] for item in current["gates"]}) == 17
+        assert [item["gate"] for item in post_q1["sequence"]] == [
+            "Q1", "Q3", "Q4", "Q5", "Q8", "Q9", "Q10_GSE", "Q2_GACR",
+            "Q6", "Q7", "Q11", "Q12", "F1", "00_START_HERE.md",
+        ]
+        assert post_q1["sequence"][6]["owner_layer"] == "GSE"
+        assert post_q1["sequence"][7]["owner_layer"] == "GACR"
+        assert all(gate["authority_effect"] == "NONE" for gate in current["gates"])
+        print("GSCC_GSE_GACR_PORTABLE_MATRIX_TEST_PASS")
+        return
     target = load(TARGET)
     current = load(CURRENT)
     post_q1 = load(POST_Q1_ROUTER)
