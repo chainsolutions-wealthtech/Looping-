@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "repository": "chainsolutions-wealthtech/Looping-",
-  "updated_at": "2026-12-16",
+  "updated_at": "2026-12-16T19:23:28+00:00",
   "role": "MATERIAL_ACTION_EVIDENCE_LEDGER",
   "event_timestamp_rule": "null quand la date originale n’est pas exposée ; recorded_at date uniquement l’enregistrement.",
   "actions": [
@@ -272,6 +272,37 @@
       ],
       "event_timestamp": null,
       "recorded_at": "2026-12-16",
+      "provider_session_ref": null
+    },
+    {
+      "action_id": "LOOP-ACT-021",
+      "kind": "W1_DOCUMENTARY_ACCEPTANCE",
+      "result": "VERIFIED",
+      "description": "W1 contract published on main via PR #5, CI and readback passed; documentary criteria satisfied, not an implemented workflow.",
+      "evidence_refs": [
+        "docs/intake/W1_CONTRACT.md",
+        "https://github.com/chainsolutions-wealthtech/Looping-/pull/5",
+        "https://github.com/chainsolutions-wealthtech/Looping-/commit/6ad4108a2d14c5fba36d61ad644af4899b50073e",
+        "https://github.com/chainsolutions-wealthtech/Looping-/actions/runs/49883491259"
+      ],
+      "event_timestamp": null,
+      "recorded_at": "2026-12-16T19:23:28+00:00",
+      "provider_session_ref": null
+    },
+    {
+      "action_id": "LOOP-ACT-022",
+      "kind": "NATIVE_WORK_PLAN_RECONCILIATION",
+      "result": "DOCUMENTED",
+      "description": "Owner mandate U15 captured, W1 documentary status DONE, W2 READY, 18 successors PENDING; native work registry only, no claim or runtime authority.",
+      "evidence_refs": [
+        "docs/memory/sources/U15.json",
+        ".governance/intake/INTAKE-0005.json",
+        ".governance/work/work-items.json",
+        "ROADMAP.md",
+        "NEXT_ACTION.md"
+      ],
+      "event_timestamp": null,
+      "recorded_at": "2026-12-16T19:23:28+00:00",
       "provider_session_ref": null
     }
   ]

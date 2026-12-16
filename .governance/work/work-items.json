@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "revision": 3,
+  "revision": 4,
   "items": [
     {
       "work_item_id": "WORK-INIT-001",
@@ -38,7 +38,7 @@
     {
       "work_item_id": "WORK-SPEC-W1-001",
       "title": "Specify document constitution and coordination workflow W1",
-      "status": "READY",
+      "status": "DONE",
       "priority": 850,
       "sequence": 3,
       "dependencies": [
@@ -63,7 +63,537 @@
         "New and existing repositories distinguished",
         "No invented activation or parallel queue"
       ],
-      "authority_note": "READY grants no GitHub or runtime permission; own route, authority and exact-HEAD controls remain mandatory."
+      "authority_note": "READY grants no GitHub or runtime permission; own route, authority and exact-HEAD controls remain mandatory.",
+      "resolution": "DOCUMENTARY_CONTRACT_SPECIFIED_AND_PUBLISHED",
+      "completed_at": "2026-12-16T19:23:28+00:00",
+      "evidence_refs": [
+        "docs/intake/W1_CONTRACT.md",
+        "https://github.com/chainsolutions-wealthtech/Looping-/pull/5",
+        "https://github.com/chainsolutions-wealthtech/Looping-/commit/6ad4108a2d14c5fba36d61ad644af4899b50073e",
+        "https://github.com/chainsolutions-wealthtech/Looping-/actions/runs/49883491259"
+      ],
+      "scope_note": "Documentary acceptance only; no executable W1, live admission, claim, runtime or global project completion is asserted.",
+      "implementation_status": "SPECIFIED_NOT_IMPLEMENTED"
+    },
+    {
+      "work_item_id": "WORK-SPEC-W2-001",
+      "title": "W2 — Arrivée, audit et réconciliation",
+      "status": "READY",
+      "priority": 840,
+      "sequence": 4,
+      "dependencies": [
+        "WORK-SPEC-W1-001"
+      ],
+      "collision_domains": [
+        "governance-state",
+        "document-constitution-spec"
+      ],
+      "next_action": "SPECIFY_ARRIVAL_AUDIT_RECONCILIATION_WORKFLOW",
+      "kind": "DOCUMENTARY_SPECIFICATION",
+      "execution_scope": "DOCUMENTATION_ONLY",
+      "roadmap_ref": "ROADMAP.md",
+      "roadmap_phase": "RP-03.C",
+      "source_ref": "docs/memory/sources/U15.json",
+      "expected_outputs": [
+        "Contrat W2, entrées A/B, inventaire et réconciliation"
+      ],
+      "acceptance_criteria": [
+        "Préconditions, sorties, refus et HEAD explicites"
+      ],
+      "authority_note": "PENDING is not dispatchable. READY grants no permission. Promote only after dependencies DONE, exact evidence, scope authority, noncollision and applicable CI/review. External mutation requires separate explicit mandate."
+    },
+    {
+      "work_item_id": "WORK-SPEC-W3-001",
+      "title": "W3 — Collecte et qualification",
+      "status": "PENDING",
+      "priority": 830,
+      "sequence": 5,
+      "dependencies": [
+        "WORK-SPEC-W2-001"
+      ],
+      "collision_domains": [
+        "governance-state",
+        "document-constitution-spec"
+      ],
+      "next_action": "SPECIFY_INFORMATION_INTAKE_WORKFLOW",
+      "kind": "DOCUMENTARY_SPECIFICATION",
+      "execution_scope": "DOCUMENTATION_ONLY",
+      "roadmap_ref": "ROADMAP.md",
+      "roadmap_phase": "RP-03.D",
+      "source_ref": "docs/memory/sources/U15.json",
+      "expected_outputs": [
+        "Contrat intake, provenance, déduplication et contradictions"
+      ],
+      "acceptance_criteria": [
+        "Sources/demandes/BASE reliées ; idempotence et HOLD_FOR_REVIEW"
+      ],
+      "authority_note": "PENDING is not dispatchable. READY grants no permission. Promote only after dependencies DONE, exact evidence, scope authority, noncollision and applicable CI/review. External mutation requires separate explicit mandate."
+    },
+    {
+      "work_item_id": "WORK-SPEC-T1-001",
+      "title": "T1 — Mémoire et continuité",
+      "status": "PENDING",
+      "priority": 820,
+      "sequence": 6,
+      "dependencies": [
+        "WORK-SPEC-W2-001",
+        "WORK-SPEC-W3-001"
+      ],
+      "collision_domains": [
+        "governance-state",
+        "document-constitution-spec"
+      ],
+      "next_action": "SPECIFY_MEMORY_CONTINUITY_WORKFLOW",
+      "kind": "DOCUMENTARY_SPECIFICATION",
+      "execution_scope": "DOCUMENTATION_ONLY",
+      "roadmap_ref": "ROADMAP.md",
+      "roadmap_phase": "RP-03.E",
+      "source_ref": "docs/memory/sources/U15.json",
+      "expected_outputs": [
+        "Contrat checkpoint, reprise planifiée et lacunes"
+      ],
+      "acceptance_criteria": [
+        "Propriétaires et preuves exactes ; aucune capture exhaustive présumée"
+      ],
+      "authority_note": "PENDING is not dispatchable. READY grants no permission. Promote only after dependencies DONE, exact evidence, scope authority, noncollision and applicable CI/review. External mutation requires separate explicit mandate."
+    },
+    {
+      "work_item_id": "WORK-SPEC-T2-001",
+      "title": "T2 — Intégrité et traçabilité",
+      "status": "PENDING",
+      "priority": 810,
+      "sequence": 7,
+      "dependencies": [
+        "WORK-SPEC-W3-001",
+        "WORK-SPEC-T1-001"
+      ],
+      "collision_domains": [
+        "governance-state",
+        "document-constitution-spec"
+      ],
+      "next_action": "SPECIFY_INTEGRITY_TRACEABILITY_WORKFLOW",
+      "kind": "DOCUMENTARY_SPECIFICATION",
+      "execution_scope": "DOCUMENTATION_ONLY",
+      "roadmap_ref": "ROADMAP.md",
+      "roadmap_phase": "RP-03.E",
+      "source_ref": "docs/memory/sources/U15.json",
+      "expected_outputs": [
+        "Contrat identifiants, dépendances, versions, tests"
+      ],
+      "acceptance_criteria": [
+        "Références résolues, cycles et doublons détectés"
+      ],
+      "authority_note": "PENDING is not dispatchable. READY grants no permission. Promote only after dependencies DONE, exact evidence, scope authority, noncollision and applicable CI/review. External mutation requires separate explicit mandate."
+    },
+    {
+      "work_item_id": "WORK-SPEC-W4-001",
+      "title": "W4 — Cahier des charges évolutif",
+      "status": "PENDING",
+      "priority": 800,
+      "sequence": 8,
+      "dependencies": [
+        "WORK-SPEC-T2-001"
+      ],
+      "collision_domains": [
+        "governance-state",
+        "document-constitution-spec"
+      ],
+      "next_action": "SPECIFY_EVOLVING_REQUIREMENTS",
+      "kind": "DOCUMENTARY_SPECIFICATION",
+      "execution_scope": "DOCUMENTATION_ONLY",
+      "roadmap_ref": "ROADMAP.md",
+      "roadmap_phase": "RP-04.A",
+      "source_ref": "docs/memory/sources/U15.json",
+      "expected_outputs": [
+        "Exigences métier, règles, profils, inconnues et critères"
+      ],
+      "acceptance_criteria": [
+        "Provenance, priorité et critères testables"
+      ],
+      "authority_note": "PENDING is not dispatchable. READY grants no permission. Promote only after dependencies DONE, exact evidence, scope authority, noncollision and applicable CI/review. External mutation requires separate explicit mandate."
+    },
+    {
+      "work_item_id": "WORK-SPEC-W5-001",
+      "title": "W5 — Software Design et architecture cible",
+      "status": "PENDING",
+      "priority": 790,
+      "sequence": 9,
+      "dependencies": [
+        "WORK-SPEC-W4-001"
+      ],
+      "collision_domains": [
+        "governance-state",
+        "document-constitution-spec"
+      ],
+      "next_action": "SPECIFY_TARGET_SOFTWARE_DESIGN",
+      "kind": "DOCUMENTARY_SPECIFICATION",
+      "execution_scope": "DOCUMENTATION_ONLY",
+      "roadmap_ref": "ROADMAP.md",
+      "roadmap_phase": "RP-04.B",
+      "source_ref": "docs/memory/sources/U15.json",
+      "expected_outputs": [
+        "Contrats données, UI, API, sécurité, architecture et ADR"
+      ],
+      "acceptance_criteria": [
+        "Architecture reliée à exigences, stack non présumée"
+      ],
+      "authority_note": "PENDING is not dispatchable. READY grants no permission. Promote only after dependencies DONE, exact evidence, scope authority, noncollision and applicable CI/review. External mutation requires separate explicit mandate."
+    },
+    {
+      "work_item_id": "WORK-SPEC-W6-001",
+      "title": "W6 — Arbitrage et planification",
+      "status": "PENDING",
+      "priority": 780,
+      "sequence": 10,
+      "dependencies": [
+        "WORK-SPEC-W4-001",
+        "WORK-SPEC-W5-001"
+      ],
+      "collision_domains": [
+        "governance-state",
+        "document-constitution-spec"
+      ],
+      "next_action": "SPECIFY_PLANNING_AND_ARBITRATION",
+      "kind": "DOCUMENTARY_SPECIFICATION",
+      "execution_scope": "DOCUMENTATION_ONLY",
+      "roadmap_ref": "ROADMAP.md",
+      "roadmap_phase": "RP-04.C",
+      "source_ref": "docs/memory/sources/U15.json",
+      "expected_outputs": [
+        "DAG, risques, priorités et ressources"
+      ],
+      "acceptance_criteria": [
+        "Dépendances acycliques, lots et critères explicites"
+      ],
+      "authority_note": "PENDING is not dispatchable. READY grants no permission. Promote only after dependencies DONE, exact evidence, scope authority, noncollision and applicable CI/review. External mutation requires separate explicit mandate."
+    },
+    {
+      "work_item_id": "WORK-BASE-LOADER-001",
+      "title": "Schéma, version et chargeur BASE",
+      "status": "PENDING",
+      "priority": 770,
+      "sequence": 11,
+      "dependencies": [
+        "WORK-SPEC-W6-001"
+      ],
+      "collision_domains": [
+        "governance-state",
+        "loop-engineering-delivery"
+      ],
+      "next_action": "IMPLEMENT_BASE_SCHEMA_LOADER",
+      "kind": "PLANNED_DELIVERY",
+      "execution_scope": "CODE_AND_TESTS_REQUIRES_ADMISSION",
+      "roadmap_ref": "ROADMAP.md",
+      "roadmap_phase": "RP-05.A",
+      "source_ref": "docs/memory/sources/U15.json",
+      "expected_outputs": [
+        "Chargeur fidèle au registre BASE avec fixtures"
+      ],
+      "acceptance_criteria": [
+        "55 nœuds historiques et 28 relations conservés ; tests"
+      ],
+      "authority_note": "PENDING is not dispatchable. READY grants no permission. Promote only after dependencies DONE, exact evidence, scope authority, noncollision and applicable CI/review. External mutation requires separate explicit mandate."
+    },
+    {
+      "work_item_id": "WORK-ENGINE-BINDING-001",
+      "title": "Raccordement au moteur et ports existants",
+      "status": "PENDING",
+      "priority": 760,
+      "sequence": 12,
+      "dependencies": [
+        "WORK-BASE-LOADER-001"
+      ],
+      "collision_domains": [
+        "governance-state",
+        "loop-engineering-delivery"
+      ],
+      "next_action": "QUALIFY_AND_BIND_LOOP_ENGINE",
+      "kind": "PLANNED_DELIVERY",
+      "execution_scope": "CODE_AND_TESTS_REQUIRES_ADMISSION",
+      "roadmap_ref": "ROADMAP.md",
+      "roadmap_phase": "RP-05.B",
+      "source_ref": "docs/memory/sources/U15.json",
+      "expected_outputs": [
+        "Qualification prototype, adaptateur additif, tests et rollback"
+      ],
+      "acceptance_criteria": [
+        "Pas de deuxième moteur/queue ; preuve d'intégration"
+      ],
+      "authority_note": "PENDING is not dispatchable. READY grants no permission. Promote only after dependencies DONE, exact evidence, scope authority, noncollision and applicable CI/review. External mutation requires separate explicit mandate."
+    },
+    {
+      "work_item_id": "WORK-SPEC-W7-001",
+      "title": "W7 — Réalisation gouvernée",
+      "status": "PENDING",
+      "priority": 750,
+      "sequence": 13,
+      "dependencies": [
+        "WORK-ENGINE-BINDING-001"
+      ],
+      "collision_domains": [
+        "governance-state",
+        "loop-engineering-delivery"
+      ],
+      "next_action": "SPECIFY_AUTHORIZED_EXECUTION_WORKFLOW",
+      "kind": "PLANNED_DELIVERY",
+      "execution_scope": "DOCUMENTATION_AND_TESTS_REQUIRES_ADMISSION",
+      "roadmap_ref": "ROADMAP.md",
+      "roadmap_phase": "RP-05.C",
+      "source_ref": "docs/memory/sources/U15.json",
+      "expected_outputs": [
+        "Contrat réalisation, scope, collision et preuves"
+      ],
+      "acceptance_criteria": [
+        "Autorité séparée du plan ; tests de non-régression"
+      ],
+      "authority_note": "PENDING is not dispatchable. READY grants no permission. Promote only after dependencies DONE, exact evidence, scope authority, noncollision and applicable CI/review. External mutation requires separate explicit mandate."
+    },
+    {
+      "work_item_id": "WORK-SPEC-W8-001",
+      "title": "W8 — Vérification et non-régression",
+      "status": "PENDING",
+      "priority": 740,
+      "sequence": 14,
+      "dependencies": [
+        "WORK-SPEC-W7-001"
+      ],
+      "collision_domains": [
+        "governance-state",
+        "loop-engineering-delivery"
+      ],
+      "next_action": "SPECIFY_VERIFICATION_WORKFLOW",
+      "kind": "PLANNED_DELIVERY",
+      "execution_scope": "DOCUMENTATION_AND_TESTS_REQUIRES_ADMISSION",
+      "roadmap_ref": "ROADMAP.md",
+      "roadmap_phase": "RP-05.C",
+      "source_ref": "docs/memory/sources/U15.json",
+      "expected_outputs": [
+        "Contrat RED/GREEN, exact SHA, CI et revue"
+      ],
+      "acceptance_criteria": [
+        "Pas de gate contournée ; écarts traçables"
+      ],
+      "authority_note": "PENDING is not dispatchable. READY grants no permission. Promote only after dependencies DONE, exact evidence, scope authority, noncollision and applicable CI/review. External mutation requires separate explicit mandate."
+    },
+    {
+      "work_item_id": "WORK-SPEC-W9-001",
+      "title": "W9 — Livraison et observation",
+      "status": "PENDING",
+      "priority": 730,
+      "sequence": 15,
+      "dependencies": [
+        "WORK-SPEC-W8-001"
+      ],
+      "collision_domains": [
+        "governance-state",
+        "loop-engineering-delivery"
+      ],
+      "next_action": "SPECIFY_DELIVERY_OBSERVATION_WORKFLOW",
+      "kind": "DOCUMENTARY_SPECIFICATION",
+      "execution_scope": "DOCUMENTATION_ONLY",
+      "roadmap_ref": "ROADMAP.md",
+      "roadmap_phase": "RP-05.C",
+      "source_ref": "docs/memory/sources/U15.json",
+      "expected_outputs": [
+        "Contrat livraison, autorisations, rollback, observation"
+      ],
+      "acceptance_criteria": [
+        "Pas de déploiement implicite ; preuves et critères"
+      ],
+      "authority_note": "PENDING is not dispatchable. READY grants no permission. Promote only after dependencies DONE, exact evidence, scope authority, noncollision and applicable CI/review. External mutation requires separate explicit mandate."
+    },
+    {
+      "work_item_id": "WORK-SPEC-W10-001",
+      "title": "W10 — Analyse d'impact",
+      "status": "PENDING",
+      "priority": 720,
+      "sequence": 16,
+      "dependencies": [
+        "WORK-SPEC-W8-001",
+        "WORK-SPEC-W9-001"
+      ],
+      "collision_domains": [
+        "governance-state",
+        "loop-engineering-delivery"
+      ],
+      "next_action": "SPECIFY_CHANGE_IMPACT_WORKFLOW",
+      "kind": "PLANNED_DELIVERY",
+      "execution_scope": "DOCUMENTATION_AND_TESTS_REQUIRES_ADMISSION",
+      "roadmap_ref": "ROADMAP.md",
+      "roadmap_phase": "RP-05.C",
+      "source_ref": "docs/memory/sources/U15.json",
+      "expected_outputs": [
+        "Contrat de changement, dépendances et réconciliation"
+      ],
+      "acceptance_criteria": [
+        "Impact sur sources, demandes, docs, code, tests"
+      ],
+      "authority_note": "PENDING is not dispatchable. READY grants no permission. Promote only after dependencies DONE, exact evidence, scope authority, noncollision and applicable CI/review. External mutation requires separate explicit mandate."
+    },
+    {
+      "work_item_id": "WORK-E2E-001",
+      "title": "Démonstration de la boucle complète",
+      "status": "PENDING",
+      "priority": 710,
+      "sequence": 17,
+      "dependencies": [
+        "WORK-SPEC-W10-001"
+      ],
+      "collision_domains": [
+        "governance-state",
+        "loop-engineering-delivery"
+      ],
+      "next_action": "DEMONSTRATE_END_TO_END_LOOP",
+      "kind": "PLANNED_DELIVERY",
+      "execution_scope": "CODE_AND_TESTS_REQUIRES_ADMISSION",
+      "roadmap_ref": "ROADMAP.md",
+      "roadmap_phase": "RP-06.A",
+      "source_ref": "docs/memory/sources/U15.json",
+      "expected_outputs": [
+        "Instruction → source → demande → document → travail → preuve"
+      ],
+      "acceptance_criteria": [
+        "Artefacts et traces liés ; aucune preuve simulée"
+      ],
+      "authority_note": "PENDING is not dispatchable. READY grants no permission. Promote only after dependencies DONE, exact evidence, scope authority, noncollision and applicable CI/review. External mutation requires separate explicit mandate."
+    },
+    {
+      "work_item_id": "WORK-RECOVERY-001",
+      "title": "Reprise, collisions et idempotence",
+      "status": "PENDING",
+      "priority": 700,
+      "sequence": 18,
+      "dependencies": [
+        "WORK-E2E-001"
+      ],
+      "collision_domains": [
+        "governance-state",
+        "loop-engineering-delivery"
+      ],
+      "next_action": "VERIFY_INTERRUPTION_RECOVERY",
+      "kind": "PLANNED_DELIVERY",
+      "execution_scope": "CODE_AND_TESTS_REQUIRES_ADMISSION",
+      "roadmap_ref": "ROADMAP.md",
+      "roadmap_phase": "RP-06.B",
+      "source_ref": "docs/memory/sources/U15.json",
+      "expected_outputs": [
+        "Tests interruption, HEAD déplacé, reprise et déduplication"
+      ],
+      "acceptance_criteria": [
+        "Pas de double exécution ; preuves durables"
+      ],
+      "authority_note": "PENDING is not dispatchable. READY grants no permission. Promote only after dependencies DONE, exact evidence, scope authority, noncollision and applicable CI/review. External mutation requires separate explicit mandate."
+    },
+    {
+      "work_item_id": "WORK-SCHEDULED-PROOF-001",
+      "title": "Recette de continuité planifiée",
+      "status": "PENDING",
+      "priority": 690,
+      "sequence": 19,
+      "dependencies": [
+        "WORK-RECOVERY-001"
+      ],
+      "collision_domains": [
+        "governance-state",
+        "loop-engineering-delivery"
+      ],
+      "next_action": "VERIFY_SCHEDULED_CONTINUATION",
+      "kind": "PLANNED_DELIVERY",
+      "execution_scope": "OBSERVATION_AND_TESTS_REQUIRES_ADMISSION",
+      "roadmap_ref": "ROADMAP.md",
+      "roadmap_phase": "RP-06.C",
+      "source_ref": "docs/memory/sources/U15.json",
+      "expected_outputs": [
+        "Passage programmé observé et résultat Git durable"
+      ],
+      "acceptance_criteria": [
+        "Distinguer cron, réveil agent et exécution ; pas de faux claim"
+      ],
+      "authority_note": "PENDING is not dispatchable. READY grants no permission. Promote only after dependencies DONE, exact evidence, scope authority, noncollision and applicable CI/review. External mutation requires separate explicit mandate."
+    },
+    {
+      "work_item_id": "WORK-PRODUCT-DESIGN-001",
+      "title": "Produit applicatif, UI/API/persistance",
+      "status": "PENDING",
+      "priority": 680,
+      "sequence": 20,
+      "dependencies": [
+        "WORK-E2E-001",
+        "WORK-RECOVERY-001"
+      ],
+      "collision_domains": [
+        "governance-state",
+        "loop-engineering-delivery"
+      ],
+      "next_action": "DESIGN_AND_BUILD_PRODUCT",
+      "kind": "PLANNED_DELIVERY",
+      "execution_scope": "CODE_AND_TESTS_REQUIRES_ADMISSION",
+      "roadmap_ref": "ROADMAP.md",
+      "roadmap_phase": "RP-07.A",
+      "source_ref": "docs/memory/sources/U15.json",
+      "expected_outputs": [
+        "Design détaillé, décision stack et implémentation testée"
+      ],
+      "acceptance_criteria": [
+        "Exigences et sécurité ; pas de déploiement implicite"
+      ],
+      "authority_note": "PENDING is not dispatchable. READY grants no permission. Promote only after dependencies DONE, exact evidence, scope authority, noncollision and applicable CI/review. External mutation requires separate explicit mandate."
+    },
+    {
+      "work_item_id": "WORK-INFRA-QUALIFY-001",
+      "title": "Infrastructure et liaison MCP/S1/S2",
+      "status": "PENDING",
+      "priority": 670,
+      "sequence": 21,
+      "dependencies": [
+        "WORK-PRODUCT-DESIGN-001"
+      ],
+      "collision_domains": [
+        "governance-state",
+        "loop-engineering-delivery"
+      ],
+      "next_action": "QUALIFY_INFRASTRUCTURE_AND_MCP_BINDING",
+      "kind": "PLANNED_DELIVERY",
+      "execution_scope": "SEPARATE_EXTERNAL_AUTHORITY_REQUIRED",
+      "roadmap_ref": "ROADMAP.md",
+      "roadmap_phase": "RP-07.B",
+      "source_ref": "docs/memory/sources/U15.json",
+      "expected_outputs": [
+        "Qualification environnement et accès, réconciliation PR #2"
+      ],
+      "acceptance_criteria": [
+        "Autorité externe vérifiée ; aucun secret Git"
+      ],
+      "authority_note": "PENDING is not dispatchable. READY grants no permission. Promote only after dependencies DONE, exact evidence, scope authority, noncollision and applicable CI/review. External mutation requires separate explicit mandate."
+    },
+    {
+      "work_item_id": "WORK-DELIVERY-001",
+      "title": "Livraison et exploitation",
+      "status": "PENDING",
+      "priority": 660,
+      "sequence": 22,
+      "dependencies": [
+        "WORK-PRODUCT-DESIGN-001",
+        "WORK-INFRA-QUALIFY-001",
+        "WORK-SCHEDULED-PROOF-001"
+      ],
+      "collision_domains": [
+        "governance-state",
+        "loop-engineering-delivery"
+      ],
+      "next_action": "DELIVER_AND_OBSERVE_LOOPING",
+      "kind": "PLANNED_DELIVERY",
+      "execution_scope": "SEPARATE_RELEASE_AUTHORITY_REQUIRED",
+      "roadmap_ref": "ROADMAP.md",
+      "roadmap_phase": "RP-07.C",
+      "source_ref": "docs/memory/sources/U15.json",
+      "expected_outputs": [
+        "Recette finale, livraison et observation avec rollback"
+      ],
+      "acceptance_criteria": [
+        "CI/revue exact SHA ; déploiement autorisé et attesté"
+      ],
+      "authority_note": "PENDING is not dispatchable. READY grants no permission. Promote only after dependencies DONE, exact evidence, scope authority, noncollision and applicable CI/review. External mutation requires separate explicit mandate."
     }
   ]
 }

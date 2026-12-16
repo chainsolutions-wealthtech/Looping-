@@ -1,7 +1,7 @@
 # W1 — Contrat de constitution et coordination documentaire
 
 - Référence existante : WORK-SPEC-W1-001 ; RP-03 ; SPECIFY_DOCUMENT_CONSTITUTION_WORKFLOW.
-- Version proposée : 1.0 ; état SPECIFIED_NOT_IMPLEMENTED, soumis à revue et preuve de publication.
+- Version 1.0 ; état SPECIFIED_NOT_IMPLEMENTED ; contrat documentaire publié par PR #5.
 - Baseline d'entrée : ab13be4a5691428a654633fc33f5f9c52cf16a8c. Mandat propriétaire du 16 décembre 2026.
 - Périmètre : DOCUMENTATION_ONLY. Ni session, claim, reçu F1, permission, ni activation du moteur ne sont produits par ce contrat.
 - Sources : PROJECT_CONTEXT.md, docs/WORK_METHOD.md, docs/ARCHITECTURE.md, docs/intake/BASE_REGISTRY.json, docs/intake/WORKFLOW_MAPPING.md, docs/memory/REQUESTS.json, ADR-0002/0003, NEXT_ACTION.md.
@@ -71,3 +71,6 @@ Checkpoint : dépôt, branche, SHA d'entrée, identifiant W1, étape, référenc
 | W1-T12 | reprise planifiée sans accès | blocage précis, aucune écriture |
 
 Critère documentaire : matrice, séquence, deux cas, erreurs, reprise et critères explicites, reliés au registre existant. Critère logiciel ultérieur : tests exécutables sur fixtures réelles, CI exact SHA et preuves de comportement. Aucun scénario de recette W1 n'est déclaré exécuté par la seule rédaction du contrat. Après validation W1, qualifier W2 puis W3 et le cahier des charges RP-04 ; ne pas créer une queue parallèle.
+
+## 6. Qualification documentaire — 16 décembre 2026
+Preuves : PR #5, main 6ad4108a2d14c5fba36d61ad644af4899b50073e, Governance CI 49883491259 SUCCESS. Les critères documentaires de WORK-SPEC-W1-001 sont satisfaits par les sections 1–5 : entrées/sorties, deux parcours, propriétaires, erreurs, reprise et recette explicites. Cette qualification technique est réalisée par le contributeur ; aucune revue humaine indépendante ni recette fonctionnelle W1 exécutée n'est revendiquée. Le statut DONE ne concerne que la spécification documentaire. W2 devient la prochaine tâche READY, après publication de la transition.

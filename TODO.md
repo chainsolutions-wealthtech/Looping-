@@ -68,7 +68,8 @@ Le propriétaire détaillé est [docs/memory/REQUESTS.json](docs/memory/REQUESTS
 La baseline est possédée par docs/baseline/BASELINE.json. Le travail suivant est la spécification W1 ; les correctifs CI-B01/CI-B02 ont été livrés par PR #3 et leurs preuves actualisées dans leur propriétaire, ainsi que les lacunes historiques. Les cases de découverte cochées ne signifient ni infrastructure observée ni CI complète réussie.
 
 ## Reprise permanente
-- [ ] Valider le candidat [W1](docs/intake/W1_CONTRACT.md) et effectuer la transition native WORK-SPEC-W1-001 seulement après ses critères.
+- [x] Valider et publier le [contrat documentaire W1](docs/intake/W1_CONTRACT.md) ; clôture documentaire seulement.
+- [ ] Spécifier W2, prochain travail READY dans la file native. Les autres successeurs restent PENDING.
 - [ ] Suivre les sous-étapes détaillées de [ROADMAP.md](ROADMAP.md), sans seconde queue.
 - [ ] Observer le premier passage planifié ChatGPT et les runs schedule GACR ; traiter les limites d'accès et d'autorité sans faux claim.
 - [ ] Réconcilier les dépendances GRT #347 et Looping #2 à leurs propriétaires.

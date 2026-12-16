@@ -2,7 +2,7 @@
   "schema_version": "1.0.0",
   "registry_id": "LOOP-REQUESTS",
   "repository": "chainsolutions-wealthtech/Looping-",
-  "updated_at": "2026-11-13T07:47:09+00:00",
+  "updated_at": "2026-12-16T19:23:28+00:00",
   "role": "CANONICAL_USER_REQUEST_LEDGER_NOT_EXECUTION_QUEUE",
   "status_vocabulary": [
     "DOCUMENTED",
@@ -653,6 +653,47 @@
       "canonical_work_item_id": "WORK-DISCOVER-001",
       "execution_authority": "NONE_FROM_THIS_RECORD",
       "remaining": "Spécifier W1 ; corriger et vérifier ultérieurement la portabilité ; conserver les limites de capture et de runtime."
+    },
+    {
+      "request_id": "LOOP-REQ-022",
+      "origin": "USER_REQUEST",
+      "title": "Poursuivre automatiquement le chantier depuis une mémoire Git permanente",
+      "source_message_ids": [
+        "U15"
+      ],
+      "source_owner": "docs/memory/CONVERSATION_LEDGER.json",
+      "interpretation": "Conserver les étapes et réaliser les travaux admissibles hors connexion en s'appuyant sur les autorités et la file natives.",
+      "context": "Continuité après PR #3/#4 ; automatisation ChatGPT créée et GACR existant.",
+      "work_method_ref": "docs/WORK_METHOD.md",
+      "architecture_component_ids": [
+        "M02",
+        "M04",
+        "M05",
+        "M06"
+      ],
+      "roadmap_phase_id": "RP-06",
+      "depends_on_request_ids": [
+        "LOOP-REQ-014",
+        "LOOP-REQ-016",
+        "LOOP-REQ-020"
+      ],
+      "status": "IN_PROGRESS",
+      "status_meaning": "Plan natif et programmation documentés ; premier passage planifié et cycle complet non attestés.",
+      "deliverable_refs": [
+        "ROADMAP.md",
+        ".governance/work/work-items.json",
+        "docs/memory/CHECKPOINT.json",
+        "NEXT_ACTION.md"
+      ],
+      "acceptance_criteria": [
+        "Toutes prochaines étapes retrouvables et dépendances explicites",
+        "Une seule file native et reprise unique",
+        "Exécution programmée attestée avec preuve Git et limites",
+        "Aucun faux claim ni mutation hors autorité"
+      ],
+      "execution_authority": "NONE_FROM_THIS_RECORD",
+      "canonical_work_item_id": "WORK-SCHEDULED-PROOF-001",
+      "remaining": "Qualifier l'exécution planifiée, les autorisations et la progression des lots sans doublon."
     }
   ],
   "derived_findings": [

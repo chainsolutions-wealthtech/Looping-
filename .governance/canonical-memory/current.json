@@ -2,19 +2,19 @@
   "schema_version": "1.0.0",
   "repository": "chainsolutions-wealthtech/Looping-",
   "canonical_branch": "main",
-  "canonical_revision": 5,
-  "work_revision": 2,
-  "observed_head_sha": "ab13be4a5691428a654633fc33f5f9c52cf16a8c",
+  "canonical_revision": 6,
+  "work_revision": 3,
+  "observed_head_sha": "6ad4108a2d14c5fba36d61ad644af4899b50073e",
   "current_checkpoint": "docs/memory/CHECKPOINT.json",
   "current_handoff": null,
-  "next_action": "SPECIFY_DOCUMENT_CONSTITUTION_WORKFLOW",
+  "next_action": "SPECIFY_ARRIVAL_AUDIT_RECONCILIATION_WORKFLOW",
   "blockers": [
-    "Historical CI-B01/CI-B02 repaired: PR #3/#4; see STATUS and checkpoint current_continuation",
-    "W1 native work remains READY; no compatible agent observed",
     "Historical coverage incomplete; runtime deferred",
-    "GRT #347 publication pending"
+    "No compatible GACR agent observed; no live claim",
+    "GRT #347 publication pending; external authority",
+    "Future work items PENDING until evidence and authorization"
   ],
-  "freshness": "CONTINUATION_EVIDENCE_UPDATED_NO_NATIVE_REVISION_TRANSITION",
+  "freshness": "W1_DOCUMENTARY_COMPLETE_W2_READY",
   "bootstrap_attestation_subject_sha": "4900f36b8aecc6cea8d7f77179f079d635c0a924",
   "attestation_model": "CHILD_COMMIT_ATTESTS_INITIALIZATION_COMMIT",
   "memory_index": "docs/memory/README.md",
@@ -34,8 +34,8 @@
     "next_action": "NEXT_ACTION.md",
     "baseline": "docs/baseline/BASELINE.json"
   },
-  "last_reviewed_at": "2026-11-13T22:58:28+00:00",
+  "last_reviewed_at": "2026-12-16T19:23:28+00:00",
   "head_semantics": "observed_head_sha is the pre-write observed input; the containing Git commit is the output artifact, never a fabricated self-SHA.",
-  "last_verified_head_sha": "3ef82febc03d3452a6c740eb7f04b15e012ff103",
-  "last_verified_at": "2026-11-13T07:53:59+00:00"
+  "last_verified_head_sha": "6ad4108a2d14c5fba36d61ad644af4899b50073e",
+  "last_verified_at": "2026-12-16T19:23:28+00:00"
 }

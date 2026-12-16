@@ -9,9 +9,9 @@
   "provider_conversation_ref": null,
   "gacr_session_id": null,
   "claim_id": null,
-  "next_action": "SPECIFY_DOCUMENT_CONSTITUTION_WORKFLOW",
-  "canonical_revision": 5,
-  "work_revision": 2,
+  "next_action": "SPECIFY_ARRIVAL_AUDIT_RECONCILIATION_WORKFLOW",
+  "canonical_revision": 6,
+  "work_revision": 3,
   "entry_evidence": "docs/baseline/BASELINE.json",
   "owners": {
     "context": "PROJECT_CONTEXT.md",
@@ -69,7 +69,7 @@
   "current_input_head_for_evidence_write": "3ef82febc03d3452a6c740eb7f04b15e012ff103",
   "entry_evidence_locator": "entry",
   "completed_work_item": "WORK-DISCOVER-001",
-  "next_work_item": "WORK-SPEC-W1-001",
+  "next_work_item": "WORK-SPEC-W2-001",
   "conversation_update": {
     "observed_at": "2026-11-13T22:58:28+00:00",
     "input_head": "d901df90cac6a52e0264c4a0369b86a07c6f300b",
@@ -93,23 +93,27 @@
     "intake": "INTAKE-0004"
   },
   "current_continuation": {
-    "observed_input_head_sha": "ab13be4a5691428a654633fc33f5f9c52cf16a8c",
-    "observed_date": "2026-12-16",
-    "verified_ci_run": 49881459601,
-    "verified_relay_run": 49881459165,
-    "work_item": "WORK-SPEC-W1-001",
+    "observed_input_head_sha": "6ad4108a2d14c5fba36d61ad644af4899b50073e",
+    "observed_at": "2026-12-16T19:23:28+00:00",
+    "verified_ci_run": 49883491259,
+    "verified_relay_run": 49883491296,
+    "completed_work_item": "WORK-SPEC-W1-001",
+    "completion_scope": "DOCUMENTARY_ONLY",
+    "work_item": "WORK-SPEC-W2-001",
     "work_status": "READY",
     "contract": "docs/intake/W1_CONTRACT.md",
     "roadmap": "ROADMAP.md",
-    "candidate_status": "SPECIFIED_NOT_IMPLEMENTED_REVIEW_PENDING",
+    "candidate_status": "W1_SPECIFIED_NOT_IMPLEMENTED_PUBLISHED",
+    "native_work_registry_revision": 4,
+    "planned_successors": 19,
     "automation": "Continuité gouvernée Looping",
     "automation_status": "CREATED_ACTIVE_FIRST_RUN_NOT_ATTESTED",
-    "next_action": "SPECIFY_DOCUMENT_CONSTITUTION_WORKFLOW",
+    "next_action": "SPECIFY_ARRIVAL_AUDIT_RECONCILIATION_WORKFLOW",
     "limits": [
       "NO_COMPATIBLE_AVAILABLE_AGENT",
       "No live F1 or claim attested",
       "GRT #347 publication pending",
-      "No native W1 transition"
+      "Remaining items PENDING; promotion subject to evidence and authority"
     ]
   }
 }

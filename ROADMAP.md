@@ -34,9 +34,9 @@ Ce tableau complète les phases existantes. Les repères ci-dessous sont des sou
 | RP-02.B | Observer déclenchements planifiés GACR | RP-02.A | runs schedule réussis et absence de régression observée | à observer |
 | RP-02.C | Réconcilier GRT #347 avec main, revue, CI, publication et pilote | chantier externe GR-000346 | livraison GRT attestée ; pas d'écrasement des états | externe, candidat CI vert |
 | RP-02.D | Qualifier adoption/mise à niveau Looping et PR #2 de liaison MCP/S1/S2 | RP-02.C pour distribution ; mandat distinct #2 | diff préservant bindings, revue, preuve réelle | à qualifier |
-| RP-03.A | W1 contrat, matrice, squelette et deux parcours | WORK-SPEC-W1-001 READY | contrat complet | candidat spécifié |
-| RP-03.B | W1 revue, CI, preuve et transition native | RP-03.A | critères W1 et autorité de transition | restant |
-| RP-03.C | W2 arrivée, audit, réconciliation | W1 validé | contrat/fixtures, séparation des portes | à spécifier |
+| RP-03.A | W1 contrat, matrice, squelette et deux parcours | WORK-SPEC-W1-001 READY | contrat complet | spécification publiée |
+| RP-03.B | W1 revue technique, CI, preuve et transition native | RP-03.A | critères W1 et autorité de transition | documentaire terminé ; revue humaine indépendante non attestée |
+| RP-03.C | W2 arrivée, audit, réconciliation | W1 validé | contrat/fixtures, séparation des portes | READY |
 | RP-03.D | W3 collecte, qualification et intake | W1/W2 | provenance, dédup, contradiction, rattachements | à spécifier |
 | RP-03.E | T1 mémoire/continuité et T2 intégrité/traçabilité | W1–W3 | tests de reprise, exact HEAD, absence de doublons | à spécifier |
 | RP-04.A | W4 cahier des charges évolutif | RP-03 | besoins, règles métier, profils, inconnues, critères | à détailler |
@@ -53,3 +53,6 @@ Ce tableau complète les phases existantes. Les repères ci-dessous sont des sou
 | RP-07.C | Livraison et exploitation | RP-07.A/B | CI/revue/déploiement et observation attestés | restant |
 
 Les lacunes historiques LOOP-REQ-005/015 restent ouvertes en transversal. Ne pas reporter un blocage externe sur un lot indépendant admissible. Aucun déploiement, nouveau droit, ni fusion externe n'est autorisé par le tableau.
+
+## Liaison à la file native
+W1 documentaire est DONE au titre des preuves PR #5 ; W2 est READY. Les 18 autres successeurs sont PENDING (pas dispatchables). La file unique .governance/work/work-items.json contient les identifiants, priorités, dépendances, sorties et critères détaillés. Les étapes externes GRT #347 et Looping #2 restent suivies à leurs autorités respectives ; aucune nouvelle queue. Les transitions READY/DONE exigent preuve, autorité, dépendances, exact HEAD et contrôle des collisions. Les statuts d'exécution ne doivent pas être déduits d'un texte de roadmap.
