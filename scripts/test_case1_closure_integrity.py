@@ -13,6 +13,11 @@ def load(path: str) -> dict:
     return json.loads((ROOT / path).read_text(encoding="utf-8"))
 
 def main() -> None:
+    if not (ROOT/".template-source").is_file():
+        assert not (ROOT/".governance/control-plane-state").exists()
+        assert not (ROOT/".governance/control-plane-db").exists()
+        print("CASE1_CLOSURE_SOURCE_ONLY_SKIP: governed target client")
+        return
     tasks = load(".governance/control-plane-state/tasks.json")
     replay = load(".governance/control-plane-state/case1-replay.json")
     catalog = load(".governance/control-plane-db/catalog.json")

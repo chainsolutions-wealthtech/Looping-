@@ -21,7 +21,15 @@ def main():
 
         # Historical live overlay regression for comment 6009181746.
         out=root/"packet-observed.json"
-        packet=mod.build_packet(OBS,out)
+        observation = OBS
+        if not (ROOT / ".template-source").is_file():
+            # Synthetic fixture only; no central live connection is copied or inferred.
+            fields = list(dict.fromkeys(mod.load_registry_module().norm_key(x) for x in mod.load_registry_module().CANONICAL_CONNECTION_FIELDS))
+            observation = root / "synthetic-observation.json"
+            overlay = {k: {"status": "OBSERVED", "value": "synthetic-test-value", "source": "unit-test"} for k in fields[:21]}
+            overlay.update({k: {"status": "UNAVAILABLE", "value": None, "source": "unit-test"} for k in fields[21:23]})
+            observation.write_text(json.dumps({"fields": overlay}), encoding="utf-8")
+        packet=mod.build_packet(observation,out)
         assert packet["expected_observation_count"] == packet["canonical_field_count"]
         assert packet["canonical_field_count"] >= 60
         assert packet["complete_accounting"] is True

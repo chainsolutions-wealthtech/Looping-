@@ -13,6 +13,28 @@ assert spec and spec.loader
 spec.loader.exec_module(mod)
 
 def main():
+    if not (ROOT / ".template-source").is_file():
+        # Clients do not receive historical probe evidence. Exercise the real
+        # portable registry builder in a temporary output, with all canonical fields.
+        import tempfile
+        import hashlib
+        provenance = mod.json.loads((ROOT/"schemas/gscc-runtime/PROVENANCE.json").read_text(encoding="utf-8"))
+        assert provenance["role"] == "STATIC_RUNTIME_CONTRACTS_ONLY"
+        for asset in provenance["assets"]:
+            data = (ROOT/asset["path"]).read_bytes()
+            digest = hashlib.sha1(f"blob {len(data)}\0".encode()+data).hexdigest()
+            assert digest == asset["source_blob"], asset
+        with tempfile.TemporaryDirectory() as td:
+            mod.OUT = Path(td) / "registry.json"
+            mod.main()
+            registry = mod.json.loads(mod.OUT.read_text(encoding="utf-8"))
+            canonical = {mod.norm_key(x) for x in mod.CANONICAL_CONNECTION_FIELDS}
+            assert len(canonical) >= 60
+            assert {x["field_id"] for x in registry["fields"]} == canonical
+            assert {x["field_id"] for x in registry["expected_observations"]} == canonical
+            assert registry["authority_granted"] is False
+        print("FIRST_TOUCH_PORTABLE_EXPECTED_FIELD_REGISTRY_TEST_PASS")
+        return
     probes = sorted(mod.PROBE_ROOT.glob("*.md"))
     assert len(probes) >= 2, probes
 

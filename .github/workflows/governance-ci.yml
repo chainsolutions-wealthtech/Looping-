@@ -33,6 +33,9 @@ jobs:
       - name: Test exhaustive first-touch capture
         run: python3 scripts/test_first_touch_capture_basic.py
 
+      - name: Test GSCC issue control challenge bridge
+        run: python3 scripts/test_gscc_issue_control_bridge.py
+
       - name: Test first-touch field block gate database
         run: python3 scripts/test_first_touch_field_block_gate.py
 
@@ -111,9 +114,6 @@ jobs:
 
       - name: Test F1 harvester package and direct-script imports
         run: python3 scripts/test_gscc_admission_harvester_import_parity.py
-
-      - name: Test GSCC issue control challenge bridge
-        run: python3 scripts/test_gscc_issue_control_bridge.py
 
       - name: Test GSCC admission GSE projection
         run: python3 scripts/test_gscc_admission_gse_projection.py
