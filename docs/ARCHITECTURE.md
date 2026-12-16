@@ -16,7 +16,7 @@ Le stockage actif de ce lot est Git : les textes et catalogues sont versionnés 
 | M02 | Qualification et coordination documentaire | Intake natif, ADR, WORK_METHOD | Revue documentaire appliquée ; orchestration automatique à concevoir |
 | M03 | Besoins, règles métier et conception | PROJECT_CONTEXT, ARCHITECTURE, demandes | Contexte et architecture initiale documentés ; cahier des charges détaillé à construire |
 | M04 | Demandes et planification | REQUESTS.json, ROADMAP, TODO | Registre documentaire présent ; pas une queue d’exécution |
-| M05 | Adaptation à l’exécution et aux preuves | Work-items/claims existants, scripts/CI, WORK_LOG | Mécanismes hérités présents ; CI complète bloquée ; nouveaux cycles non démontrés |
+| M05 | Adaptation à l’exécution et aux preuves | Work-items/claims existants, scripts/CI, WORK_LOG | Mécanismes hérités présents ; CI réparée sur PR #3/#4/#5 ; nouveaux cycles non démontrés |
 | M06 | Mémoire, état et continuité | Pointeur canonique, STATUS, ACTIONS, checkpoint/handoff | Routage documentaire présent ; aucune nouvelle session GACR créée |
 
 ```mermaid
@@ -62,7 +62,7 @@ Observations GitHub, empreintes, intake/cursor, décisions, ACTIONS, WORK_LOG, r
 Historique Git append-only, pas de force-push ni réécriture. Une correction réversible s’effectue par commit additif ou revert contrôlé selon les dépendances. Reprendre le checkpoint, reobserver HEAD, vérifier les propriétaires et réconcilier les modifications avant écriture. Une contradiction conserve les deux sources et une disposition explicite.
 
 ## Architectural constraints and open decisions
-Conserver la base en huit familles, la frontière source/client du template et l’indépendance des autorités. Ne pas restaurer aveuglément dans le client les fichiers source-only manquants qui bloquent la CI. Restent ouverts : contrats détaillés W1, cahier des charges, schéma exécutable BASE, règles de classement et d’impact, critères du prototype, profil technique et topologie. Tout choix qui invalide une décision antérieure exige un ADR.
+Conserver la base en huit familles, la frontière source/client du template et l’indépendance des autorités. Ne pas restaurer aveuglément dans le client les fichiers source-only manquants qui bloquent la CI. W1 documentaire publié ; restent ouverts : W2–W10/T1–T2, cahier des charges, schéma exécutable BASE, règles de classement et d’impact, critères du prototype, profil technique et topologie. Tout choix qui invalide une décision antérieure exige un ADR.
 
 ## Baseline de l’architecture observée
-Le snapshot complet, les composants présents et leurs limites sont possédés par docs/baseline/BASELINE.json. Le plugin GSCC GitHub MCP est présent en source avec son Dockerfile ; il n’est pas attesté construit ou déployé pour Looping-. Les défauts d’appels vers les ressources source-only sont analysés dans CI_COMPATIBILITY. Le prochain travail précise W1, sans activer le modèle cible.
+Le snapshot complet, les composants présents et leurs limites sont possédés par docs/baseline/BASELINE.json. Le plugin GSCC GitHub MCP est présent en source avec son Dockerfile ; il n’est pas attesté construit ou déployé pour Looping-. Les défauts d’appels vers les ressources source-only sont analysés dans CI_COMPATIBILITY. Le prochain travail précise W2, sans activer le modèle cible.

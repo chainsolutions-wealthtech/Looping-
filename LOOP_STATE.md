@@ -9,8 +9,8 @@
   "canonical_branch": "main",
   "baseline_head": "e8fed08594726e3506bd1903877a5815ad68da9b",
   "baseline_ref": "docs/baseline/BASELINE.json",
-  "next_action": "SPECIFY_DOCUMENT_CONSTITUTION_WORKFLOW",
-  "last_verification": "BASELINE_QUALIFIED_FULL_CI_BLOCKED",
+  "next_action": "SPECIFY_ARRIVAL_AUDIT_RECONCILIATION_WORKFLOW",
+  "last_verification": "W1_DOCUMENTARY_PUBLISHED_CI_SUCCESS",
   "checkpoint": "docs/memory/CHECKPOINT.json"
 }
 ```

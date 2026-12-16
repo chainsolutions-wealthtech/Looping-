@@ -33,3 +33,5 @@ La baseline qualifiée et ses limites ont pour propriétaire [docs/baseline/BASE
 
 ## Continuité du 16 décembre 2026
 La feuille de route détaillée est désormais le tableau de décomposition dans ROADMAP.md. Le premier contrat est [W1_CONTRACT.md](../intake/W1_CONTRACT.md). La reprise programmée ChatGPT « Continuité gouvernée Looping » complète GACR ; elle réobserve les propriétaires existants et ne crée ni queue ni autorité parallèle. Un run programmé effectif doit être attesté séparément ; aucune capture exhaustive des conversations n'est présumée. La source Git et le registre natif demeurent prioritaires.
+
+Le mandat [U15](sources/U15.json) est capturé et réconcilié par INTAKE-0005. Le contrat W1 est publié, clôture documentaire seulement. W2 est le prochain travail READY et les 18 successeurs PENDING figurent dans la file native. Lire NEXT_ACTION pour éviter de rejouer W1.

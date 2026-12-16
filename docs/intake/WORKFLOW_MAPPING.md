@@ -25,4 +25,4 @@ Les cinq boucles spécialisées retrouvées dans la source MCP (migration, netto
 WF-00 du dépôt Loop est une spécification candidate externe ; une correspondance de rôle peut être étudiée avec W1, sans les fusionner ni transférer automatiquement leur autorité.
 
 ## Contrat W1 détaillé
-Le candidat [W1_CONTRACT.md](W1_CONTRACT.md) développe le repère W1 existant : SPECIFIED_NOT_IMPLEMENTED. Les autres workflows conservent leurs identifiants et restent à qualifier selon ROADMAP.
+Le contrat publié [W1_CONTRACT.md](W1_CONTRACT.md) développe le repère W1 existant : SPECIFIED_NOT_IMPLEMENTED. Les autres workflows conservent leurs identifiants et restent à qualifier selon ROADMAP.

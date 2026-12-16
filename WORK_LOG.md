@@ -67,3 +67,6 @@ Ajouter ici les preuves d'exécution significatives, commandes, runs CI, anomali
 - Projection de continuités GACR relue vide ; aucun continuity_id, session ou claim créé.
 - WORK-SPEC-W1-001 et la prochaine action SPECIFY_DOCUMENT_CONSTITUTION_WORKFLOW sont inchangés.
 - Les dates natives indisponibles restent null ; les textes sont conservés en JSON lorsque nécessaire pour préserver leurs espaces Markdown.
+
+## 2026-12-16T19:23:28+00:00 — Publication W1 et qualification des successeurs
+PR #5 fusionnée au SHA 6ad4108a2d14c5fba36d61ad644af4899b50073e, CI 49883491259 SUCCESS et relais 49883491296 SUCCESS. Contrat W1 vérifié au titre de la spécification uniquement. U15 capturé, INTAKE-0005 réconcilié ; plan de 19 successeurs ajouté à la file native, dont W2 READY et 18 PENDING. Aucun claim, reçu, mutation externe ni exécution W1 revendiqués. NEXT_ACTION=SPECIFY_ARRIVAL_AUDIT_RECONCILIATION_WORKFLOW.

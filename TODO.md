@@ -65,7 +65,7 @@ Le propriétaire détaillé est [docs/memory/REQUESTS.json](docs/memory/REQUESTS
 - Détailler les contrats de workflows puis le raccordement moteur : LOOP-REQ-003/004/007/008.
 
 ## Découverte qualifiée et restant
-La baseline est possédée par docs/baseline/BASELINE.json. Le travail suivant est la spécification W1 ; les correctifs CI-B01/CI-B02 ont été livrés par PR #3 et leurs preuves actualisées dans leur propriétaire, ainsi que les lacunes historiques. Les cases de découverte cochées ne signifient ni infrastructure observée ni CI complète réussie.
+La baseline est possédée par docs/baseline/BASELINE.json. W1 documentaire est publié, le travail suivant est W2 ; les correctifs CI-B01/CI-B02 ont été livrés par PR #3 et leurs preuves actualisées dans leur propriétaire, ainsi que les lacunes historiques. Les cases de découverte cochées ne signifient ni infrastructure observée ni CI complète réussie.
 
 ## Reprise permanente
 - [x] Valider et publier le [contrat documentaire W1](docs/intake/W1_CONTRACT.md) ; clôture documentaire seulement.
