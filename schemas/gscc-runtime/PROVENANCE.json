@@ -17,6 +17,21 @@
       "path": "schemas/gscc-runtime/first-touch-entry-contract.json",
       "source_path": ".governance/control-plane-state/first-touch-entry-contract.json",
       "source_blob": "5c36242da05b114ea35377ae5056330c11747724"
+    },
+    {
+      "path": "schemas/gscc-runtime/008_gscc_observable_entry_pipeline.sql",
+      "source_path": ".governance/control-plane-db/008_gscc_observable_entry_pipeline.sql",
+      "source_blob": "3e2b91a82791e8f72566b48fe7fc2fd7ff69f15f"
+    },
+    {
+      "path": "schemas/gscc-runtime/009_gscc_post_q1_gate_route.sql",
+      "source_path": ".governance/control-plane-db/009_gscc_post_q1_gate_route.sql",
+      "source_blob": "cc7b8b76e6114c6b9df3a7c37671c7d3638afdc4"
+    },
+    {
+      "path": "schemas/gscc-runtime/010_gscc_arrival_session_identity.sql",
+      "source_path": ".governance/control-plane-db/010_gscc_arrival_session_identity.sql",
+      "source_blob": "bbd8ebeb6f94c5a747bd63c091ef7507eee9eee3"
     }
   ]
 }
